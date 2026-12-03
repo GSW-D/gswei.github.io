@@ -11,6 +11,7 @@ const SITE = {
 };
 
 const NEWS = [
+  {date: "12/2026", text: "One paper was accepted by AAAI 2027. Congrats to Zhihao."},
   {date: "10/2026", text: "One paper was accepted by PG 2026. Congrats to Zihan."},
   {date: "09/2026", text: "One paper was accepted by CGF 2026. Congrats to Zhihao."},
   {date: "07/2026", text: "One paper was accepted by ACM Multimedia 2026. Congrats to Zhenyu."},
@@ -30,6 +31,15 @@ const NEWS = [
 ];
 
 const PUBLICATIONS = [
+  {
+    title: "EvGeo-VGGT: Learning Geometry-aware Event Representations for 3D Reconstruction under Overexposure",
+    authors: "Zhihao Li, Chen Wang, Honghao Dai, Guangshun Wei†, Yiran Shen, Yuanfeng Zhou†",
+    venue: "AAAI, 2027",
+    year: 2027,
+    area: "geometry",
+    image: "source_files/EvGeo.png",
+    links: [{label: "Paper", url: ""}]
+  },
   {
     title: "An Electrostatic Field-Driven Method for Point Cloud Normal Orientation",
     authors: "Wang, Zihan, Long, Ma, Wei, Guangshun, Li, Jiaze, and Zhou, Yuanfeng",
